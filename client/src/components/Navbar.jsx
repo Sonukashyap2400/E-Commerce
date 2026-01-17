@@ -62,7 +62,7 @@ const Navbar = () => {
 
             {/* Admin Button */}
             <a 
-              href="http://localhost:5174" 
+              href="https://forever-admin-eta-sandy.vercel.app" 
               target="_blank" 
               rel="noopener noreferrer"
               className="hidden md:block px-4 py-2 bg-blue-600 text-white rounded-lg text-sm font-medium hover:bg-blue-700 transition cursor-pointer"
