@@ -134,7 +134,7 @@ const Navbar = () => {
         {/* Actions */}
         <div className="border-t p-8 flex flex-col gap-6 text-xl">
           <a 
-            href="http://localhost:5174" 
+            href="https://forever-admin-eta-sandy.vercel.app" 
             target="_blank" 
             rel="noopener noreferrer"
             className="cursor-pointer hover:text-blue-500"
