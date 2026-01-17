@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+
+
+/* Hide scrollbars but keep scrolling */
+html,
+body {
+  /* allow scrolling */
+  overflow: auto;
+
+  /* Firefox */
+  scrollbar-width: none;
+}
+
+/* WebKit (Chrome, Edge, Safari) */
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* Button click feedback */
+button, .cursor-pointer {
+  transition: all 0.15s ease;
+  user-select: none;
+}
+
+button:active, .cursor-pointer:active {
+  transform: scale(0.95);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none !important;
+}
